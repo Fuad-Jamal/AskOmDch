@@ -21,4 +21,5 @@ public class CheckoutTest extends base.BaseTest {
 //        assertTrue(user2.getOrderDetails().contains("Thank you. Your order has been received."),"Order not completed");
 
     }
+
 }

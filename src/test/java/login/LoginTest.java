@@ -12,7 +12,6 @@ public class LoginTest extends BaseTest {
     public void loginTest(){
     AccountPage login = homePage.goToAccountPage();
     login.loginOption("kaching","2HWhqSPu68N6bHr");
-//    String title = login.goToDashboard().get
     assertEquals(login.goToDashboard().getDashBoardText(),"Dashboard", "User is not logged in");
 }
 }

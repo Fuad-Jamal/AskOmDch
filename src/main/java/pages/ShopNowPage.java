@@ -40,4 +40,5 @@ public class ShopNowPage {
         driver.findElement(searchButton).click();
         return new ProductPage(driver);
     }
+
 }

@@ -14,4 +14,5 @@ public class HoverTest extends base.BaseTest {
         store.hoverIcon();
         assertEquals(store.getHoverText(), "VIEW CART", "Hover text is incorrect");
     }
+
 }

@@ -14,5 +14,4 @@ public class ProductPage {
     public String getDescriptionText(){
         return driver.findElement(description).getText();
     }
-
 }

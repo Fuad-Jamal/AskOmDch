@@ -13,4 +13,5 @@ public class SearchTest extends base.BaseTest {
         store.searchProduct("anchor");
         assertEquals(store.clickSearch().getDescriptionText(), "Description", "Search result is incorrect");
     }
+
 }
