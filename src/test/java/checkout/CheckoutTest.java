@@ -18,7 +18,6 @@ public class CheckoutTest extends base.BaseTest {
         CheckoutPage user1 = user.goToCheckout();
         user1.billingDetails("colode","pyeeri", "thegym","770","dubai","00077","0555555555","pyeeri@colode.thegym");
         CompleteOrderPage user2 = user1.setPlaceOrder();
-//        assertTrue(user2.getOrderDetails().contains("Thank you. Your order has been received."),"Order not completed");
-
     }
+
 }

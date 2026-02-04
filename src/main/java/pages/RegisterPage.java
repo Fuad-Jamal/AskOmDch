@@ -14,5 +14,4 @@ public class RegisterPage {
     public String getDashBoardText(){
         return driver.findElement(dashBoard).getText();
     }
-
 }

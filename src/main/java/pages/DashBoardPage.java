@@ -14,4 +14,5 @@ public class DashBoardPage {
     public String getDashBoardText(){
         return driver.findElement(dashBoard).getText();
     }
+
 }

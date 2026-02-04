@@ -13,4 +13,5 @@ public class CartTest extends base.BaseTest {
         accessory.addToCart();
         assertTrue(accessory.viewCart().contains("View cart"), "Cart text is incorrect");
     }
+
 }

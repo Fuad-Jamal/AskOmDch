@@ -33,4 +33,5 @@ public class WomenPage {
         driver.findElement(By.linkText("CHECKOUT")).click();
         return new CheckoutPage(driver);
     }
+
 }
